@@ -1,0 +1,9 @@
+{
+  "name": "social-battesimo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Il social del battesimo: foto, cuori e commenti degli invitati in un posto solo",
+  "scripts": { "dev": "node dev-server.mjs", "test": "node test/api.test.mjs" },
+  "dependencies": { "@netlify/blobs": "^11.1.15" },
+  "engines": { "node": ">=20" }
+}
